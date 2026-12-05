@@ -11,7 +11,7 @@ media = (notaUm + notaDois) / 2
 
 if media >= 7:
     print('Você foi aprovado!')
-elif 5 <= media < 6.9:
+elif 5 <= media < 7:
     print('Você está em recuperação')
 else:
     print('Reprovado')

@@ -14,13 +14,13 @@ anoDeNascimento = int(input('Digite seu ano de nascimento: '))
 idade = dataAtual - anoDeNascimento
 print(idade)
 
-if idade > 20:
+if idade > 25:
     print('Você é master!')
-elif idade == 20:
+elif idade >= 20:
     print('Você é senior!')
-elif 15 < idade < 19:
+elif 15 <= idade <= 19:
     print('Você é junior')
-elif 10 < idade < 14:
+elif 10 <= idade <= 14:
     print('Você é infantil')
 else:
     print('Você é mirim!')
